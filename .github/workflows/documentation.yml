@@ -1,0 +1,43 @@
+name: Documentation
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Only the latest documentation is published.
+concurrency:
+  group: documentation
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    # The same image as in .devcontainer/devcontainer.json
+    container: ghcr.io/daiku-lang/daiku:edge
+    steps:
+      - uses: actions/checkout@v7
+      # dub uses git to determine the version.
+      - run: git config --global --add safe.directory '*'
+      # Downloads the version of daiku-doc which is specified in dub.sdl.
+      - run: dub fetch
+      - run: dub run daiku-doc
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build/doc
+
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v5
