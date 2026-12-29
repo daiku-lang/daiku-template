@@ -1,0 +1,20 @@
+{
+    "name": "daiku",
+    // Contains the compiler, dub, firtool and Verilator. The tests on GitHub use the same image.
+    "image": "ghcr.io/daiku-lang/daiku:edge",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                // D and Daiku
+                "webfreak.code-d",
+                // The generated SystemVerilog code
+                "mshr-h.veriloghdl",
+                // Waveforms
+                "surfer-project.surfer"
+            ],
+            "settings": {
+                "d.dubCompiler": "ldc2"
+            }
+        }
+    }
+}
