@@ -14,3 +14,6 @@ The design is in `src/counter.d`, the test bench in `test/counter.cpp`.
 
 GitHub runs the tests for every commit, and publishes the documentation of the branch `main` using GitHub Pages. Enable
 this once in the settings of your repository: choose "GitHub Actions" as the source in the section "Pages".
+
+This template is in the public domain (CC0), so you can use it without any conditions. Replace `LICENSE.txt` with the
+license of your own design.
