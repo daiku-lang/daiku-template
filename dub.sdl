@@ -3,6 +3,3 @@ description "A counter as a start for your own design"
 targetType "executable"
 
 dependency "daiku" version="~>0.1.0-alpha.1"
-
-// Only a tool for `dub run daiku-doc`, not a part of the design
-dependency "daiku-doc" version="~>0.1.0-alpha.3"
