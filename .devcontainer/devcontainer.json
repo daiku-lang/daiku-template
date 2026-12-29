@@ -10,7 +10,9 @@
                 // The generated SystemVerilog code
                 "mshr-h.veriloghdl",
                 // Waveforms
-                "surfer-project.surfer"
+                "surfer-project.surfer",
+                // Preview of the documentation
+                "ms-vscode.live-server"
             ],
             "settings": {
                 "d.dubCompiler": "ldc2"

@@ -10,7 +10,8 @@ Studio Code and choose "Reopen in Container".
 | `test/simulate.sh` | simulates the counter, and writes the waveform to `build/counter.vcd` |
 | `dub run daiku-doc` | writes the documentation to `build/doc/index.html` |
 
-The design is in `src/counter.d`, the test bench in `test/counter.cpp`.
+The design is in `src/counter.d`, the test bench in `test/counter.cpp`. To read the documentation in Visual Studio Code,
+right-click `build/doc/index.html` and choose "Show Preview".
 
 Names which are not valid in SystemVerilog are encoded, for example `value$reg` as `DkN5valueP3reg`. This writes a copy
 with the original names. It is only for reading:
