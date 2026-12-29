@@ -1,0 +1,6 @@
+/build/
+.dub/
+*.o
+*.a
+/daiku-template
+/daiku-template-test-*

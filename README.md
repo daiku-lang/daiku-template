@@ -1,0 +1,16 @@
+# Daiku template
+
+A counter as a start for your own design. Everything runs in a dev container: open this directory in Visual
+Studio Code and choose "Reopen in Container".
+
+| Command | Result |
+|---|---|
+| `dub run` | writes the SystemVerilog code to `build/counter.sv` |
+| `dub test` | runs the `unittest` blocks |
+| `test/simulate.sh` | simulates the counter, and writes the waveform to `build/counter.vcd` |
+| `dub run daiku-doc` | writes the documentation to `build/doc/index.html` |
+
+The design is in `src/counter.d`, the test bench in `test/counter.cpp`.
+
+GitHub runs the tests for every commit, and publishes the documentation of the branch `main` using GitHub Pages. Enable
+this once in the settings of your repository: choose "GitHub Actions" as the source in the section "Pages".
