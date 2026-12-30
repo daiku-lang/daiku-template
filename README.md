@@ -3,6 +3,17 @@
 A counter as a start for your own design. Everything runs in a dev container: open this directory in Visual
 Studio Code and choose "Reopen in Container".
 
+## First start
+
+1. Open the project in the dev container.
+2. Visual Studio Code asks whether missing packages should be downloaded. Choose "Always", or run `dub fetch` in the terminal.
+3. When the download is finished, press Ctrl+Shift+P and run "Developer: Reload Window".
+
+The last step is only necessary once. The language server does not find packages which are downloaded after its start, so
+there is no completion for `daiku` before.
+
+## Commands
+
 | Command | Result |
 |---|---|
 | `dub run` | writes the SystemVerilog code to `build/counter.sv` |
